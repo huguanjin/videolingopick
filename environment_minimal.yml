@@ -1,0 +1,33 @@
+name: videolingo_minimal
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - streamlit
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - pillow
+  - pip
+  - pip:
+    - whisperx
+    - openai
+    - yt-dlp
+    - moviepy
+    - pydub
+    - azure-cognitiveservices-speech
+    - edge-tts
+    - pyannotate-audio
+    - pyannote-core
+    - pyannote-database
+    - pyannote-metrics
+    - pyannote-pipeline
+    - spacy
+    - torch
+    - torchvision
+    - torchaudio
+    - transformers
+    - langcodes

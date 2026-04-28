@@ -1,0 +1,2334 @@
+1
+00:00:00,209 --> 00:00:05,265
+ä»ä»¬æé¢æçè½æºæ¶è å°æ¾èå½±å
+The energy usage they're thinking is going to pretty significantly affect
+
+2
+00:00:05,265 --> 00:00:09,867
+æä»¬çæç æ­¤å¤ AI ä»£ççè½èè¿è¶ä»¥å¾ä»»ä½å·¥ä½è´è½½
+Our planet and... Agents need more of it than any workload previously
+
+3
+00:00:09,867 --> 00:00:11,948
+ä½å¶è§æ¨¡éçº§æªç¶ä¸å
+but it's at a different unit of scale.
+
+4
+00:00:11,948 --> 00:00:13,489
+ä½ ææå¾ä»ä¹
+What are you most excited about
+
+5
+00:00:13,489 --> 00:00:16,450
+å½æºè½ææ¬è¶è¿äºé¶æ¶ï¼
+when the cost of intelligence approaches zero?
+
+6
+00:00:16,450 --> 00:00:20,873
+ä½ ç¥é ç®åä¸ºäºæå¶éèæä¿è¿ç»æµå¢é¿
+You know, right now to tame either inflation or improve economic growth
+
+7
+00:00:20,873 --> 00:00:21,773
+æä»¬é½éè¦ä¸äºå¸®å©
+we need some help.
+
+8
+00:00:21,773 --> 00:00:23,814
+ä½ æ¯å¦è®¾æ³è¿ä¸ä¸ªæªæ¥
+Do you ever see a future in
+
+9
+00:00:23,814 --> 00:00:26,135
+æä½ç³»ç»ä¹ç±»ä¼¼
+which the operating system is similar
+
+10
+00:00:26,135 --> 00:00:27,416
+å¯è½æ²¡æ
+where there's maybe no
+
+11
+00:00:27,416 --> 00:00:30,757
+çè³å ä¹æ²¡æä¼ ç»åºå±ä»£ç ï¼
+or very little underlying traditional code?
+
+12
+00:00:30,757 --> 00:00:34,239
+ææ¯æ çæ¯ä¸å±é½å¿é¡»éæ°ææ³
+Every layer of the tech stack has to be reimagined.
+
+13
+00:00:34,239 --> 00:00:37,122
+ä½ ä¹åæ¾è¯´è¿è½¯ä»¶...
+You had previously said the software
+
+14
+00:00:37,122 --> 00:00:40,224
+åºç¨å±å°æ´åä¸ºä»£ç
+the application layer is going to collapse down into agents.
+
+15
+00:00:40,224 --> 00:00:44,388
+è¿å¯¹äºåç´ SaaS å¬å¸æå³çä»ä¹ï¼
+And what does that mean for vertical SaaS companies?
+
+16
+00:00:44,388 --> 00:00:46,390
+å¥½ç è¨æäº è°¢è°¢ä½ åæèå¤©
+All right, Satya, thanks for chatting with me.
+
+17
+00:00:47,630 --> 00:00:50,872
+æ­åä½ å¨ Build å¤§ä¼ä¸åå¸çææåå®¹
+Congratulations on everything you announced at Build.
+
+18
+00:00:50,872 --> 00:00:52,152
+å¯ æè¿æå ä¸ªé®é¢
+Yeah, I had a few questions.
+
+19
+00:00:52,152 --> 00:00:56,174
+ä½ æ¾ä¸»å¯¼äºéå¸¸æåçéå¤§è½¬å
+You've overseen very successful major transitions
+
+20
+00:00:56,174 --> 00:01:00,055
+å¨å¾®è½¯äºä¸å¡ ä»¥åå¼æºçæ®å
+at Microsoft Cloud, the adoption of open source
+
+21
+00:01:00,055 --> 00:01:02,597
+èç°å¨æä»¬æ­£å¤äºä¸ä¸æ¬¡è½¬åä¸­
+and now we're kind of in this next one.
+
+22
+00:01:02,597 --> 00:01:07,358
+éçè¿äºå¼ºå¤§ AI ä»£ççå´èµ·
+With the rise of these incredibly powerful AI agents
+
+23
+00:01:07,358 --> 00:01:10,221
+æ¨æ¯å¦ä½æèæ¢è¦æå¥å¶ä¸­
+how are you thinking about investing in that
+
+24
+00:01:10,221 --> 00:01:13,822
+åè¦å¼é¡¾ç°æäº§åçº¿çå¢
+while also maintaining the current product suite that you have
+
+25
+00:01:13,822 --> 00:01:15,844
+ä»¥åå®å³å°é¢ä¸´çéå¤§åé©ï¼
+and the major changes that are coming to it?
+
+26
+00:01:15,844 --> 00:01:16,465
+å¯ é¦å
+Yeah, first of all
+
+27
+00:01:16,465 --> 00:01:20,447
+éå¸¸æè°¢æ¨åå æä»¬çå¼åèå¤§ä¼
+thanks so much for being at our developer conference.
+
+28
+00:01:20,447 --> 00:01:24,308
+ææ¯è¿ä¹çç é¦å
+You know, the way I think about it is, first
+
+29
+00:01:24,308 --> 00:01:26,150
+ä½ å¿é¡»æ¥æ±æ°äºç© å¯¹åï¼
+you have to embrace what's new, right?
+
+30
+00:01:26,150 --> 00:01:30,671
+æè®¤ä¸º å³ä¾¿æä»¬å·²ç»èº«å¤å¶ä¸­ä¸¤ä¸å¹´äº
+And that's where I think even Now that we're even two to three years in
+
+31
+00:01:30,671 --> 00:01:36,179
+æ è®ºä½ å¦ä½çå® æä»¬é½å·²è¿å¥ AI æ¶ä»£åä»£çä¸»å¯¼çç½ç»æ¶ä»£
+depending on how you count into this AI era and this agenting web era
+
+32
+00:01:36,179 --> 00:01:40,063
+æå»ºä»£ççæ¨¡å¼
+the patterns of what it means to build agents
+
+33
+00:01:40,063 --> 00:01:42,688
+æå»ºåºç¨çè·¯å­ä¹è¶æ¥è¶æ¸æ°äº
+build apps is becoming clearer.
+
+34
+00:01:42,688 --> 00:01:45,932
+æä»¥ä½ å¾éæ°å®¡è§ä¸ä¸è¿ä¸ªææ¯æ äº
+So you have to really go look at this tech stack.
+
+35
+00:01:46,958 --> 00:01:50,519
+ä½ ä¸ºä¹åçå·¥ä½è´è½½æ­å»ºç
+that you have that you built maybe for a previous workload
+
+36
+00:01:52,078 --> 00:01:55,379
+ç°å¨éè¦ä»ç¬¬ä¸æ§åçåºå éæ°è®¾è®¡äº
+now needs to be really thought up from first principles
+
+37
+00:01:55,379 --> 00:01:56,519
+ä¸ºæ°çå·¥ä½è´è½½ å¯¹å§ï¼
+for the new workload, right?
+
+38
+00:01:56,519 --> 00:01:59,561
+çè³å°±æ¿åºç¡è®¾æ½å±æ¥è¯´ å¯¹å§ï¼
+So take even the infrastructure layer, right?
+
+39
+00:01:59,561 --> 00:02:00,320
+æ¾ç¶ æä»¬éå¸¸
+Obviously, we are very
+
+40
+00:02:00,320 --> 00:02:05,682
+éå¸¸èªè±ªæä»¬å¨å¨çæ¥æ 70 ä¸ª Azure åºå
+very proud of the fact that we have 70 regions of Azure all over the world.
+
+41
+00:02:05,682 --> 00:02:06,423
+ç¶åä½ å°±ä¼è¯´ å
+And then you say, wow
+
+42
+00:02:06,423 --> 00:02:08,163
+æä»¬ç°å¨éè¦æ¹é å®ä»¬
+we now need to retrofit them
+
+43
+00:02:08,163 --> 00:02:11,424
+æèè®©å®ä»¬åæ AI å·¥å å¯¹å§ï¼
+or fit them to become AI factories, right?
+
+44
+00:02:11,424 --> 00:02:13,407
+è¿å¤§æ¦å°±æ¯æä»¬è¯¥åç
+That's kind of what you need to do.
+
+45
+00:02:13,407 --> 00:02:18,512
+ç»æåç° å°±æ¿ ChatGPT æ Copilot è¿æ ·çåºç¨æ¥è¯´
+Turns out that if you take even an app like ChatGPT or Copilot
+
+46
+00:02:18,512 --> 00:02:21,574
+å®ç¡®å®éè¦å¤§éç GPU æ AI å éå¨
+it definitely needs a lot of GPUs or AI accelerators
+
+47
+00:02:21,574 --> 00:02:23,455
+ä½å®ä¹éè¦å¶ä»ææéå¥è®¾æ½
+but it also needs everything else.
+
+48
+00:02:23,455 --> 00:02:28,258
+äºå®ä¸ å®å¨è®­ç»åæ¨çé¶æ®µé½éè¦æµ·éå­å¨
+It needs, in fact, tons of storage, both during training and inference.
+
+49
+00:02:28,258 --> 00:02:32,222
+å®éè¦å¤§éç®å æ¯å¸¸è§ç®å èé AI å éç®å
+It needs a ton of compute, regular compute, not AI accelerated compute,
+
+50
+00:02:32,222 --> 00:02:36,825
+ä»¥ä¾¿ä¾å¦ä¸ºä»£çæä¾è¿è¡ç¯å¢
+in order to be able to, for example, have the environments for agents.
+
+51
+00:02:36,825 --> 00:02:39,587
+æè¶£çæ¯ ç»æåç°æä»¬ææå»ºç
+So interestingly enough, it turns out what we built
+
+52
+00:02:39,587 --> 00:02:43,432
+å¨è¿å» 15 å¹´é ç°å¨å¯è½æ´å·ç¸å³æ§
+over the last 15 years may be more relevant now
+
+53
+00:02:43,432 --> 00:02:48,075
+å ä¸ºä»£çå¯¹è¿äºçéæ± æ¯ä»¥å¾ä»»ä½å·¥ä½è´è½½é½å¤
+because agents need more of it than any workload previously.
+
+54
+00:02:48,075 --> 00:02:50,518
+ä½å®å¤äºä¸åçè§æ¨¡å±é¢
+But it's at a different unit of scale.
+
+55
+00:02:50,518 --> 00:02:52,959
+æä»¥è¿å·®ä¸å¤å°±æ¯æä»¬ Infernair è¦åç
+So that's kind of what we have to do at the Infernair.
+
+56
+00:02:52,959 --> 00:02:54,259
+æ°æ®ä¹ä¸æ · å¯¹å§ï¼
+Same thing with data, right?
+
+57
+00:02:54,259 --> 00:02:55,800
+æ¿æ°æ®æ¥è¯´ ä½ ä¼åç°
+Take data and you say, well, you know
+
+58
+00:02:55,800 --> 00:02:58,141
+æ°æ®ä¸ç´ä»¥æ¥é½ä¸æ­¤ç¸å³ å°±æ¿æ°æ®åºæ¥è¯´
+data has been always about, take a database
+
+59
+00:02:58,141 --> 00:03:01,364
+ä½ ä¼å¨å¶ä¸­ä¸ºäººãå°ç¹ãäºç©å®ä¹æ¨¡å¼
+you said that's where you schematize people, places, things.
+
+60
+00:03:02,395 --> 00:03:06,556
+ä½ç°å¨ä½ å¯ä»¥å°æºè½å±å¼å¥æ°æ®
+But now you can bring the intelligence layer to the data,
+
+61
+00:03:06,556 --> 00:03:08,497
+å¯¹å§ï¼ææ¨çå¼æç´æ¥åç½®å¶ä¸­
+right, a reasoning engine straight in.
+
+62
+00:03:08,497 --> 00:03:11,218
+æ¯å¦æä»¬å±ç¤ºè¿æé·çæ¼ç¤ºä¹ä¸ å°±æ¯è¿ä¸ª Postgres
+Like one of the coolest demos we showed was this Postgres
+
+63
+00:03:11,218 --> 00:03:14,500
+å®éå¸¸æ¨¡åå ä»¥è³äºä½ ç°å¨å¯ä»¥æ··å
+which is so modular that you can now mix
+
+64
+00:03:14,500 --> 00:03:18,002
+å¹¶å¨ä½ ç SQL æ¥è¯¢ä¸­æ··æ­å¤§è¯­è¨æ¨¡åååº å¯¹å§ï¼
+and match in your SQL query an LLM response, right?
+
+65
+00:03:18,002 --> 00:03:18,581
+ä½ æ³æ³
+I mean, think about
+
+66
+00:03:18,581 --> 00:03:20,643
+ä½ è½çæä»ä¹æ ·çæ¥è¯¢è®¡å
+the query plan you can generate.
+
+67
+00:03:20,643 --> 00:03:23,084
+æä»¥æè§_å¾_
+So I feel that
+
+68
+00:03:23,084 --> 00:03:26,843
+ææ¯æ çæ¯ä¸å±é½å¾éæ°ææ³
+every layer of the tech stack has to be reimagined.
+
+69
+00:03:26,843 --> 00:03:29,246
+ä½è¿ä¹æå³ç æä»¬å¯ä»¥æ
+But it also means we can take
+
+70
+00:03:29,246 --> 00:03:31,609
+è¿å» 15 å¹´æåºè²çæææ¿åºæ¥
+some of the best work we've done over the last 15 years
+
+71
+00:03:31,609 --> 00:03:33,069
+ä½¿ä¹å¾ä»¥ç´¯ç§¯
+and have it compound
+
+72
+00:03:33,069 --> 00:03:35,431
+è®©å¼åèè½å¨æ­¤åºç¡ä¸æç»­åç
+for our developers so
+
+73
+00:03:35,431 --> 00:03:37,193
+从而让他们从中获益。
+that they can get the benefits of it.
+
+74
+00:03:37,193 --> 00:03:38,235
+æä»¥æä»¬æ¯è¿ä¹
+So that's how we are
+
+75
+00:03:38,235 --> 00:03:39,014
+èèçï¼
+thinking about it
+
+76
+00:03:39,014 --> 00:03:41,437
+å¦ä½ç¡®ä¿
+which is how do we make sure
+
+77
+00:03:41,437 --> 00:03:43,840
+è½å¯¹ææ¯æ çæ¯ä¸å±é½æè
+we think about every layer of the tech stack
+
+78
+00:03:43,840 --> 00:03:45,722
+ä»ç¬¬ä¸æ§åçåºå
+from a first principles perspective
+
+79
+00:03:45,722 --> 00:03:48,704
+éå¯¹æå»ºçæ°å AI å·¥ä½è´è½½
+for the new AI workloads that are being built
+
+80
+00:03:48,704 --> 00:03:49,384
+åçæ­£å°
+and then really
+
+81
+00:03:49,384 --> 00:03:50,346
+å°å¶æ´åèµ·æ¥ ä»¥ä¾¿
+stitch together so
+
+82
+00:03:50,346 --> 00:03:51,567
+è½æ»¡è¶³å®¢æ·çå®é
+that it meets the real world
+
+83
+00:03:51,567 --> 00:03:52,904
+éæ±
+needs of customers.
+
+84
+00:03:52,904 --> 00:03:54,385
+æ¯å æä»¥ç¨æ·...
+Yeah, so the end users
+
+85
+00:03:54,385 --> 00:03:58,190
+ç¹å«æ¯å¯¹å¤§å®¶é½å¾çæçäº§å åæ¯ Office 365
+especially for products that people are so familiar with, Office 365,
+
+86
+00:03:58,190 --> 00:04:01,432
+æä¼°è®¡è¿äºäº§åä¼ååå¾éå¸¸å¿«
+these products, I assume, are going to be changing so rapidly.
+
+87
+00:04:01,432 --> 00:04:03,094
+é£è¿ç§å éæçæ¯ä»ä¹ï¼
+So what is that acceleration
+
+88
+00:04:03,094 --> 00:04:04,056
+ä»¥åæµç¨ä¼å¦ä½ååï¼
+and the change in the process?
+
+89
+00:04:04,056 --> 00:04:04,997
+æ¯å è¿ç¡®å®æºæææç å¯¹å§ï¼
+Yeah, it's a fascinating thing, right?
+
+90
+00:04:04,997 --> 00:04:07,419
+å°±æ¿ Office æ¥è¯´
+If I look at Office, right, there are,
+
+91
+00:04:07,419 --> 00:04:10,014
+æè®¤ä¸ºæä¸ç§å éæ¨¡å¼
+I'd say, three modes of acceleration.
+
+92
+00:04:10,014 --> 00:04:11,514
+Microsoft 365
+Microsoft 365.
+
+93
+00:04:11,514 --> 00:04:14,056
+ç¬¬ä¸ç§å°±æ¯å¨æ°æ¨¡å¼
+The first is the brand new mode
+
+94
+00:04:14,056 --> 00:04:16,997
+é£å°±æ¯ä¸º AI æé çæ° UI
+which is I have this new UI for AI
+
+95
+00:04:16,997 --> 00:04:20,098
+è¿å¯ä»¥è¯´å°±æ¯ä¸ªæ°æ¡æ¶
+which literally is this new scaffolding,
+
+96
+00:04:20,098 --> 00:04:25,358
+éæäºèå¤©ãæç´¢åç¬è®°åè½
+which has chat, which has search, which has notebooks
+
+97
+00:04:25,358 --> 00:04:26,639
+ç¨äºæ¶é
+which is a place where I collect
+
+98
+00:04:26,639 --> 00:04:29,060
+åç§å¼ææ°æ®
+all these heterogeneous collections of data
+
+99
+00:04:29,060 --> 00:04:31,420
+å¹¶å¤çæ­å®¢ä¹ç±»ç
+and do things like podcasts
+
+100
+00:04:31,420 --> 00:04:34,101
+è¿æé³é¢æ¦è§ç­ç­
+and audio overviews and all of that.
+
+101
+00:04:34,101 --> 00:04:38,923
+æè¿æ AI ä»£ç æ¯å¦ç ç©¶åååæå¸
+I have agents, right, like these researcher and analysts.
+
+102
+00:04:38,923 --> 00:04:41,923
+æå¯ä»¥æä»»å¡å§æ´¾ç»å®ä»¬ ç­ç­
+So these are things that I can delegate tasks to and so on.
+
+103
+00:04:41,923 --> 00:04:43,483
+æ¥æè¿ä¸åçæ¯å¤ªä»¤äººå´å¥äº
+It's so exciting to have all of that.
+
+104
+00:04:43,483 --> 00:04:45,305
+æçè³è¿æ Copilot Studio
+And I even have the co-pilot studio.
+
+105
+00:04:45,305 --> 00:04:46,045
+æ¢å¥è¯è¯´
+So in other words
+
+106
+00:04:46,045 --> 00:04:47,105
+æå¯ä»¥æå»º AI ä»£ç
+I can build agents.
+
+107
+00:04:47,105 --> 00:04:47,264
+æ²¡é
+Right.
+
+108
+00:04:47,264 --> 00:04:48,365
+è¿å°±æ¯æ°åå
+So that's the new thing.
+
+109
+00:04:48,365 --> 00:04:49,925
+å°±æ¯è¯´
+It's just, you know
+
+110
+00:04:49,925 --> 00:04:53,379
+æç°å¨æäº AI åä»£ççç¨æ·çé¢
+like I now have a UI for AI and agents.
+
+111
+00:04:53,379 --> 00:04:54,720
+è¿æä¸ªæææçå°æ¹
+Here's the other interesting thing.
+
+112
+00:04:54,720 --> 00:04:58,221
+Teams æææè¿äºé½å¸¦å¥äºå¤äººæ¨¡å¼ å¯¹å§ï¼
+Teams takes all of that into multiplayer mode, right?
+
+113
+00:04:58,221 --> 00:05:00,564
+ææè¿äºä»£ç æé½è½ç¨ä¸
+All of those agents are available to me
+
+114
+00:05:00,564 --> 00:05:02,805
+å¨æçé¢éåä¼è®®é å¯¹å§ï¼
+in my channel, in my meeting, right?
+
+115
+00:05:02,805 --> 00:05:04,766
+æä»¥ Teams å°±æäºä¸ä¸ªè½½ä½
+So Teams becomes the scaffolding in
+
+116
+00:05:04,766 --> 00:05:10,089
+ææ AI ç°å¨é½è½ä»¥å¤äººæ¨¡å¼ä¸æåä½
+which all of the AI now is working with me in multiplayer mode.
+
+117
+00:05:10,089 --> 00:05:12,612
+ç¬¬ä¸ç§æ¨¡å¼æ¯æçåå¤´å·¥ä½
+And the third mode is my heads down,
+
+118
+00:05:12,612 --> 00:05:15,374
+å°±å GitHub Copilot ä¸ VS Code ç»åé£æ ·
+just like how in GitHub Copilot with VS Code
+
+119
+00:05:15,374 --> 00:05:16,935
+æåå¤´åä»£ç 
+I'm heads down coding away
+
+120
+00:05:16,935 --> 00:05:19,584
+ä½æè¿æ AI å©æè½ç¨
+but I have agents that I can use.
+
+121
+00:05:19,584 --> 00:05:21,505
+æåå¤´å¤ç Excel è¡¨æ ¼
+I'm heads down on an Excel spreadsheet
+
+122
+00:05:21,505 --> 00:05:24,327
+æç Copilot èå¤©å°±å¨é£å¿
+and I have my copilot chat right there.
+
+123
+00:05:24,327 --> 00:05:26,348
+è¿å°±åæä½æ°æ®ç§å­¦å®¶
+That is like having a data scientist
+
+124
+00:05:26,348 --> 00:05:29,488
+å¨æåæè¡¨æ ¼æ¶ å°±å¨ææè¾¹
+next to me while I'm analyzing a spreadsheet.
+
+125
+00:05:29,488 --> 00:05:31,810
+å½æå¨åææ¡£æ¶
+While I'm writing a document
+
+126
+00:05:31,810 --> 00:05:33,817
+æè¾¹å°±æä½ç ç©¶å
+I have a researcher right there.
+
+127
+00:05:33,817 --> 00:05:37,098
+æä»¬çæ³æ³æ¯ æä»¬åºæ¬ä¸ææ¯ä¸ª Office ç»å¸
+The idea is we've turned every office canvas
+
+128
+00:05:37,098 --> 00:05:39,600
+é½åæäºå¯å¯¹è¯çéæå¼åç¯å¢
+into an IDE with chat, essentially
+
+129
+00:05:39,600 --> 00:05:40,860
+å¦æä½ é£æ ·æ³çè¯
+if you think about it that way.
+
+130
+00:05:40,860 --> 00:05:42,880
+æä»¥å¨æç§æä¹ä¸è¯´
+So in some sense
+
+131
+00:05:42,880 --> 00:05:46,423
+æè§å¾ç°å¨ M365 ç³»ç»çä»·å¼
+I feel like the value of even the M365 system
+
+132
+00:05:46,423 --> 00:05:50,584
+ä¹éä¹ä¸æ­ç´¯ç§¯æåäº
+now has gotten to be more compounded
+
+133
+00:05:50,584 --> 00:05:54,247
+å ä¸ºæºè½å·²èå¥ææè¿äºå±é¢
+because of intelligence getting built into all of these layers.
+
+134
+00:05:54,247 --> 00:05:56,567
+æä»¥ææ³å°±æ­¤åæ·±å¥ä¸ç¹
+So I want to continue on that note a little bit.
+
+135
+00:05:56,567 --> 00:05:59,449
+ä½ ä¹åæ¾è¯´è¿ è½¯ä»¶...
+You had previously said the software
+
+136
+00:05:59,449 --> 00:06:02,531
+åºç¨å±å°è½¬åä¸ºæºè½ä»£ç
+the application layer is going to collapse down into agents
+
+137
+00:06:02,531 --> 00:06:04,283
+æè¿ä¸ºæ­¤åäºä¸ä¸ªè§é¢
+and I made a video about it
+
+138
+00:06:04,283 --> 00:06:05,485
+æ é¢æ¯ãSaaS å·²æ­»ã
+called it SaaS is Dead.
+
+139
+00:06:05,485 --> 00:06:07,505
+å®å¼èµ·äºå¹¿æ³å³æ³¨
+It garnered a lot of attention.
+
+140
+00:06:07,505 --> 00:06:10,988
+é£éé¢æäºå¾æ£çæ³æ³
+That was really cool thoughts about it.
+
+141
+00:06:10,988 --> 00:06:12,589
+ä½ææ³å¬å¬...
+But I want to hear, you know
+
+142
+00:06:12,589 --> 00:06:15,312
+æ ¸å¿è§ç¹æ¯ æªæ¥å°ä¼æä»£çå±
+the assertion is there's going to be the agent layer
+
+143
+00:06:15,312 --> 00:06:17,915
+å¶ä¸æ¹åä¼æä¾ä»£çè¯»åçåºå±æ°æ®åº
+and then under that there's going to be the grounded database
+
+144
+00:06:17,915 --> 00:06:19,415
+
+that the agents can read and write from.
+
+145
+00:06:20,471 --> 00:06:23,591
+è¿å¯¹äºåç´ SaaS å¬å¸æå³çä»ä¹ï¼
+What does that mean for vertical SaaS companies?
+
+146
+00:06:23,591 --> 00:06:26,512
+ä»ä»¬è¯¥å¦ä½ä¸ºè¿ä¸ªæªæ¥ååå¤ï¼
+How do they prepare themselves for this future?
+
+147
+00:06:26,512 --> 00:06:27,774
+æ¯ç å°±åæä»¬ææäººä¸æ ·
+Yeah, like all of us.
+
+148
+00:06:27,774 --> 00:06:30,355
+æè®¤ä¸ºæ¹æ³æ¯
+I think the way to go about it
+
+149
+00:06:30,355 --> 00:06:31,995
+çè³æ¯æä»¬ä»å¤©å±ç¤ºçæ¼ç¤º å¯¹å§ï¼
+even the demo we showed today, right?
+
+150
+00:06:31,995 --> 00:06:38,081
+å¶å® é£éé¢å°±æ¯ Dynamics 365 æ¬è´¨ä¸æ¯ä¸ä¸ª MCP æå¡å¨
+Literally, there was Dynamics 365 with essentially an MCP server.
+
+151
+00:06:38,081 --> 00:06:43,384
+å®è¢« Copilot Studio ç¨æ¥ç¼æ
+that was used by Copilot Studio to orchestrate
+
+152
+00:06:43,384 --> 00:06:47,245
+ä¸ä¸ªè·¨è¶ CRM çå¤ä»£çåºç¨ç¨åº
+a multi-agent application that spanned CRM
+
+153
+00:06:47,245 --> 00:06:50,226
+以及许多其他记录系统
+and many other systems of record
+
+154
+00:06:50,226 --> 00:06:52,728
+å¹¶åºæ¬å®æäºç¼æ
+and then completed essentially the orchestration
+
+155
+00:06:52,728 --> 00:06:54,589
+å¤æä¸å¡æµç¨ç
+of a complex business process.
+
+156
+00:06:54,589 --> 00:06:57,110
+这似乎已是现实。
+That seems to be here and now.
+
+157
+00:06:57,110 --> 00:06:58,050
+æçæææ¯ è¿æç¹
+I mean, it's kind of
+
+158
+00:06:58,050 --> 00:06:59,791
+æ¾èæè§
+clear as day that
+
+159
+00:06:59,791 --> 00:07:01,752
+å½ä½ æè
+when you go about thinking about
+
+160
+00:07:01,752 --> 00:07:04,233
+ä¸å¡æµç¨åä¸å¡åºç¨æ¶
+business process and business applications
+
+161
+00:07:04,233 --> 00:07:05,774
+ä½ å°±å¿é¡»è¿è¡ç»å
+you have to compose yourself
+
+162
+00:07:05,774 --> 00:07:07,548
+ä»¥è¿ç§æ¹å¼
+into something like that.
+
+163
+00:07:07,548 --> 00:07:10,252
+è¿æå³çå½»åºçæ¹å
+And so, yeah, that will mean pretty radical change
+
+164
+00:07:10,252 --> 00:07:12,115
+å¦æä½ ä¹ååªè®¤ä¸º
+if you all you thought was, hey
+
+165
+00:07:12,115 --> 00:07:13,375
+我就是记录系统，
+I'm the system of record
+
+166
+00:07:13,375 --> 00:07:14,598
+ææ¯äº¤äºç³»ç»
+or system of engagement
+
+167
+00:07:14,598 --> 00:07:15,418
+è¯¸å¦æ­¤ç±»
+or what have you.
+
+168
+00:07:15,418 --> 00:07:17,882
+èè¿åªæ¯å·¥ä½æµ
+And it's just about workflows
+
+169
+00:07:17,882 --> 00:07:19,144
+åºäºææ°æ®èå·²
+on top of my data.
+
+170
+00:07:19,144 --> 00:07:21,767
+èè¿ç§æ¨¡å¼å°æ æ³ç»´æ
+And that's the scope that's just not going to persist.
+
+171
+00:07:21,767 --> 00:07:23,959
+æä»¥æè§å¾æä»¬é½å¾...
+So I think we have to all be.
+
+172
+00:07:23,959 --> 00:07:27,060
+æ±æå¼æ¾æåº¦å¹¶ç§¯æåä¸è¿ä¸ª
+open to participating in what is this
+
+173
+00:07:27,060 --> 00:07:30,283
+ä»£çå¼ç½ç»ä¸­æ°çç¼æå±
+new orchestration layer in the agentic web
+
+174
+00:07:30,283 --> 00:07:34,305
+å®æ¬è´¨ä¸ä¼æå¤ä¸ªåç«¯ å¯¹å§ï¼
+that will be essentially will have multiple backends, right?
+
+175
+00:07:34,305 --> 00:07:37,146
+ä½ ç SaaS åºç¨å°æ¯å¶ä¸­ä¸ä¸ªåç«¯
+Your SaaS application will be one backend.
+
+176
+00:07:37,146 --> 00:07:39,966
+ä½ æå¥½æ¯æç±»ä¼¼ MCP çæ¹æ¡
+You better support something like MCP in order
+
+177
+00:07:39,966 --> 00:07:43,187
+æè½åä¸å°ä»£çå¼ç½ç»ä¸­
+to be able to participate in the agentic web.
+
+178
+00:07:43,187 --> 00:07:46,149
+ä¹è®¸å NL Web è¿æ ·çææ¯ çè³è½åå°
+And then maybe even something like NL Web could even reduce
+
+179
+00:07:46,149 --> 00:07:48,370
+è¿äºè¿æ¥å¨çé»å å¯¹å§ï¼
+the friction of all these connectors, right?
+
+180
+00:07:48,370 --> 00:07:50,091
+å ä¸ºå¦æä½ æ³æ³ä¼ä¸
+Because if you think about enterprises, you know
+
+181
+00:07:50,091 --> 00:07:54,473
+å¨è¿æ¥å¨çå·¥ä½æ¹å¼ä¸å­å¨çå¾å¤§çé»å
+you have a significant sort of friction in how connectors work.
+
+182
+00:07:54,473 --> 00:07:58,254
+å NL Web è¿æ ·çææ¯ å³ä½¿å¨ä¼ä¸åé¨ä¹è½å¸¦æ¥å·¨å
+Something like NL Web could be massive change even inside the enterprise.
+
+183
+00:07:58,254 --> 00:08:00,115
+æä»¥æè§å¾ æ²¡é
+And so I feel like, yes
+
+184
+00:08:00,115 --> 00:08:03,918
+æè®¤ä¸ºæä»¬å¼åç SaaS åºç¨å¯è½å¿é¡»å½»åºåé©
+I think SaaS applications we built may have to radically change
+
+185
+00:08:03,918 --> 00:08:07,841
+æè½éåºæªæ¥
+in order to adapt themselves for this future.
+
+186
+00:08:07,841 --> 00:08:10,829
+å°±æ¿è¿äº SaaS å¬å¸æ¥è¯´
+Let's just say these SaaS companies
+
+187
+00:08:10,829 --> 00:08:12,454
+ä½ è®¤ä¸ºå®ä»¬ä¼ä¸ºå®¢æ·ç»´æ¤
+do you think they're going to be curators
+
+188
+00:08:12,454 --> 00:08:15,218
+è¿äºåå§çå®æ°æ®åï¼
+of this ground truth data for their customers
+
+189
+00:08:15,218 --> 00:08:19,079
+èä»£çåä¼ç±åå¾®è½¯è¿æ ·çå¹³å°å¬å¸æä¾
+and then the agents will be provided by platform companies like Microsoft.
+
+190
+00:08:19,079 --> 00:08:21,180
+å¯ æçæææ¯ æä¸ç´å¨æè
+Yeah, I mean, I sort of think about like
+
+191
+00:08:21,180 --> 00:08:23,562
+æä¸å¤ªæ¸æ¥äºææç»ä¼å¦ä½åå±
+it's unclear to me exactly how it all shakes out
+
+192
+00:08:23,562 --> 00:08:26,884
+å ä¸ºæä»¬è¿åå¼ºè°äºéè¦æ§
+because in some sense all of us overstate the importance
+
+193
+00:08:26,884 --> 00:08:28,464
+æä»¬å½ä¸æ¥æçä¸è¥¿
+of one thing that we have today
+
+194
+00:08:28,464 --> 00:08:30,745
+ä½å®éä¸ å¨è¿äºå¹³å°æ´è¿­ä¸­
+but the reality is in these platform shifts
+
+195
+00:08:30,745 --> 00:08:33,186
+ä»·å¼åæ­£é½ä¼å¨å«å¤äº§ç å¯¹å§ï¼
+the value will anyway get created somewhere else, right?
+
+196
+00:08:33,186 --> 00:08:36,868
+æä»¥è¯´ å½æ ¹ç»åº
+So this is where, you know, like at the end of the day
+
+197
+00:08:36,868 --> 00:08:38,149
+æ ¸å¿ä»»å¡æ¯ä»ä¹ï¼
+what's the job to be done?
+
+198
+00:08:38,149 --> 00:08:41,884
+æ ¸å¿ä»»å¡æ¯å®æä¸é¡¹ä¸å¡æµç¨
+The job to be done is to complete a business process.
+
+199
+00:08:41,884 --> 00:08:44,166
+å³é®ä¸å¨äºæä¸ªè®°å½ç³»ç»
+It's not about any one system of record
+
+200
+00:08:44,166 --> 00:08:48,748
+ä¹ä¸å¨äºå®çç®¡ç ææä¸ªä»£çãæä¸ªå·¥ä½æµç¨
+and its curation or it's not about any one agent or one workflow.
+
+201
+00:08:48,748 --> 00:08:50,589
+å®å³ä¹çæ¯æ´ä½
+It's about the entirety of it.
+
+202
+00:08:50,589 --> 00:08:50,850
+å¯¹
+Right.
+
+203
+00:08:50,850 --> 00:08:54,392
+æä»¥å¯¹ææ¥è¯´ é£å°±æ¯è¶å¿æå¨
+So that to me is where the water is flowing.
+
+204
+00:08:54,392 --> 00:08:55,292
+èé®é¢æ¯
+And the question is
+
+205
+00:08:55,292 --> 00:08:57,874
+ä½ å¦ä½é¡ºå¿èä¸º èä¸æ¯æ³ç
+how do you flow with it versus thinking
+
+206
+00:08:57,874 --> 00:08:59,914
+èªå·±æ¥ææ¤åæ²³
+that somehow I have this moat
+
+207
+00:08:59,914 --> 00:09:01,755
+å¹¶ä¸ç´§æä¸æ¾
+and I'm going to hold on to it
+
+208
+00:09:01,755 --> 00:09:05,275
+ææ¯å´ç»å®åè¡¨é¢æç« ï¼
+or I'm going to build some sort of facade around it?
+
+209
+00:09:05,275 --> 00:09:07,596
+æ¯å¦åªæ¯ä¸ªä»£çåç«¯ä¹ç±»ç
+which has an agent head or what have you
+
+210
+00:09:07,596 --> 00:09:10,418
+ä½è¿æ æ³å¨é¢æ»¡è¶³
+but it's not the comprehensive view of what
+
+211
+00:09:10,418 --> 00:09:13,418
+å®¢æ·çå®ééæ±
+the customer in this case needs to get done.
+
+212
+00:09:13,418 --> 00:09:17,480
+æ¯ç æççå¾åæ¬¢ä½ è¯´çä¸åç±»åçä»£ç
+Yeah, I really like that you said different types of agents
+
+213
+00:09:17,480 --> 00:09:19,942
+å°ä¼ç¸äºäº¤æµ ä¸åçæ°æ®åº
+are going to be talking together, different databases
+
+214
+00:09:19,942 --> 00:09:20,642
+è¿ççä¸éè¦
+it doesn't really matter
+
+215
+00:09:20,642 --> 00:09:22,423
+è¿åªæ¯ä¸ä¸ªæ½è±¡å±
+it's just an abstraction layer.
+
+216
+00:09:22,423 --> 00:09:24,624
+è¿å¬èµ·æ¥é½å¾è®©äººå´å¥
+So that all sounds really exciting.
+
+217
+00:09:24,624 --> 00:09:26,225
+ä½ è¿æå°ä¸ç¹
+Another thing you mentioned
+
+218
+00:09:26,225 --> 00:09:30,625
+ä½ æ¾å¨ä¸æ¬¡éè®¿ä¸­è¯´è¿ å½ä½ æååå·¥æ¶
+you had said in an interview that when you hire somebody, an employee
+
+219
+00:09:30,625 --> 00:09:32,871
+ä½ éä½£çæ¯ä»ä»¬çæªæ¥
+you're hiring them in the future.
+
+220
+00:09:32,871 --> 00:09:34,594
+ä»¥åä»ä»¬èªå¸¦çä»£ç
+and their basket of agents
+
+221
+00:09:34,594 --> 00:09:36,375
+è¿è®©æå¾çè¿·
+which is fascinating to me.
+
+222
+00:09:36,375 --> 00:09:37,736
+ä½ææ³è¯·ä½ åè¯´æä¸ä¸
+But I wanted to get some clarity on that
+
+223
+00:09:37,736 --> 00:09:41,980
+å ä¸ºå¾å¯è½å¬å¸ ä¹å°±æ¯éä¸»
+because it seems like most likely the company, the employer,
+
+224
+00:09:41,980 --> 00:09:44,322
+ä¼æ³æ¥æè¿äº IP ä¹å°±æ¯é£äºä»£ç
+is going to want to own that IP, the agents
+
+225
+00:09:44,322 --> 00:09:46,065
+å°±åæ¥æä¼ ç»ç¥è¯äº§æé£æ ·
+just like they would own traditional IP.
+
+226
+00:09:46,065 --> 00:09:47,806
+é£æ¨è½åå·ä½è¯´è¯´åï¼
+So maybe you can add some clarity.
+
+227
+00:09:47,806 --> 00:09:48,846
+æ²¡é
+Actually, that's correct.
+
+228
+00:09:48,846 --> 00:09:52,049
+äºå®ä¸ æ¨è¯´çä¹æ­£æ¯æä»¬ççæ³ å¯¹å§ï¼
+In fact, what you said is sort of our view, right?
+
+229
+00:09:52,049 --> 00:09:54,273
+å³ä¾¿çä»å¤©çå¬å
+If I look at even today's announcements
+
+230
+00:09:54,273 --> 00:09:59,696
+å¬å¸çç¥è¯äº§æå°åºæ¯ä»ä¹å¢ å¯¹å§ï¼
+because What is the intellectual property of a company, right?
+
+231
+00:09:59,696 --> 00:10:03,798
+å³ä½¿æä»¬ä»»ä½äººå¨å·¥ä½ä¸­çææ ä¹é½æ¯å¬å¸çè´¢äº§
+Even the work product of any one of us at work is the company's property.
+
+232
+00:10:03,798 --> 00:10:06,760
+æä»¥æè§å¾ å³ä½¿æ¯ä»£ç æåµä¹ä¼æ¯è¿æ ·
+And so that I think is going to be the case even with agents.
+
+233
+00:10:06,760 --> 00:10:12,224
+èè¿ æ­£æ¯æä»¬æ©å±ç°æä½ç³»çæ ¹æ¬åå ä¹ä¸ å¯¹å§ï¼
+And that's one of the fundamental reasons why we extended the rails, right?
+
+234
+00:10:12,224 --> 00:10:14,572
+ç°å¨ ä»£çä¹æäºèº«ä»½ ID
+Now agents have an entry ID.
+
+235
+00:10:14,572 --> 00:10:20,437
+å¯¹è¿äºä»£ççæ¡ä»¶è®¿é®ç®¡ç
+You can manage conditional access for these agents
+
+236
+00:10:20,437 --> 00:10:24,640
+å°±åç®¡çç»ç»åé¨äººåä¸æ ·
+just like you do with people inside of an organization.
+
+237
+00:10:24,640 --> 00:10:27,224
+Purview åæ ·è³å³éè¦
+Purview, another super important thing.
+
+238
+00:10:27,224 --> 00:10:29,546
+å¦æä»£çè¦è®¿é®æ°æ®
+If agents are going to have access to data
+
+239
+00:10:29,546 --> 00:10:33,389
+å®ä»¬å¿é¡»éµå¾ªåæ ·çæ°æ®ä¿æ¤åæ°æ®æå©
+it needs to be subject to the same data protection and data rights.
+
+240
+00:10:33,389 --> 00:10:36,211
+å¯¹äº å®å¨æ§ä¹ä¸æ ·
+And security, by the way.
+
+241
+00:10:36,211 --> 00:10:39,554
+ä»£çç¯å¢åºåç»ç«¯ä¸æ ·ç®¡ç
+You want to manage the agent environment like an endpoint.
+
+242
+00:10:39,554 --> 00:10:41,416
+è¿å°±æ¯ Defender å­å¨çåå 
+So that's why Defender exists.
+
+243
+00:10:41,416 --> 00:10:42,136
+å®å°ç¡®ä¿
+is going to make sure
+
+244
+00:10:42,136 --> 00:10:44,278
+ä¸ä¼åçå­æ®çªåç­é®é¢
+that there is no credential theft or what have you.
+
+245
+00:10:44,278 --> 00:10:46,759
+æä»¥ æä»¬å¡å¿å°
+So absolutely, thinking of all of the things
+
+246
+00:10:46,759 --> 00:10:48,500
+èº«ä»½ç®¡çæ¹é¢æåçä¸å
+we've done from identity management
+
+247
+00:10:48,500 --> 00:10:52,965
+å¯¹äººåå IT åºç¡è®¾æ½çä¿é
+and security for people and their IT infrastructure
+
+248
+00:10:52,965 --> 00:10:56,427
+ä¹å°éç¨äº AI ä»£çåå¶ IT åºç¡è®¾æ½
+is going to be done for agents and their IT infrastructure.
+
+249
+00:10:56,427 --> 00:10:57,788
+æ¯å è¿å¾æéç
+Yeah, you know, that makes a lot of sense.
+
+250
+00:10:57,788 --> 00:10:59,929
+æä¹è§å¾å¾å¤äººä¼æé 
+And I also suspect a lot of people are going to build
+
+251
+00:10:59,929 --> 00:11:02,491
+èªå·±çä¸ªäººä»£ç ç¨äºä¸ªäººçæ´»
+their own personal agents for their personal life.
+
+252
+00:11:02,491 --> 00:11:04,133
+é£ä¹è®¸ ä½ è§å¾æªæ¥ä¼ä¸ä¼
+And maybe, do you see a future in
+
+253
+00:11:04,133 --> 00:11:07,575
+ä»ä»¬ä¹ä¼æè¿äºä¸ªäººä»£çå¸¦å°å·¥ä½ä¸­å¢ï¼
+which they are also bringing those personal agents into work?
+
+254
+00:11:07,575 --> 00:11:08,596
+è¿ä¸ªé®é¢é®å¾å¥½
+That's a great question.
+
+255
+00:11:08,596 --> 00:11:11,666
+æçæææ¯ ä½ èªå¸¦çè¿ç§ç³»ç»
+I mean, the system... where you bring your own
+
+256
+00:11:11,666 --> 00:11:14,647
+å³äºä¸ªäººä»£ççè®¾ç½® å¿é¡»è®¾è®¡æ
+personal agents has to be done
+
+257
+00:11:14,647 --> 00:11:19,769
+è½å¤é¿åè¿ä¸¤ä¸ªé¢åä¹é´åºç°æ°æ®æ³é²
+in such a way that these two worlds don't have the data leakage.
+
+258
+00:11:19,769 --> 00:11:21,269
+è¿ææ¯é®é¢æå¨
+That's the issue.
+
+259
+00:11:21,269 --> 00:11:22,530
+å°±æ¿æç®åçæ¥è¯´
+Let's even take the simple thing
+
+260
+00:11:22,530 --> 00:11:24,731
+æçä¸ªäººé®ç®±åå¬å¸é®ç®±
+which is my email and my corporate email.
+
+261
+00:11:25,784 --> 00:11:27,667
+å¦ä» å®ä»¬æ¯åèªç¬ç«ç
+Today, there are two segregated things.
+
+262
+00:11:27,667 --> 00:11:29,068
+å¯¹åºçä¸¤ç§èº«ä»½
+There are two identities
+
+263
+00:11:29,068 --> 00:11:33,773
+æä»¬ç¥éå¦ä½åºäºéç§åå å°æ°æ®åå¼
+and we know how to separate state out for both privacy reasons
+
+264
+00:11:33,773 --> 00:11:36,034
+ä¹åºäºç¥è¯äº§æçèé
+and for also intellectual property reasons.
+
+265
+00:11:36,034 --> 00:11:38,136
+è¿ä¸¤ç¹é½å¾æç¨
+Both of those are helpful.
+
+266
+00:11:38,136 --> 00:11:39,658
+ææ³è¿å°±æ¯å³é®
+I think something like that.
+
+267
+00:11:39,658 --> 00:11:44,462
+è¿å°±æ¯ä¸ºä»ä¹æä»¬çè³å¨ Entra åå¾®è½¯è´¦æ·ä¸é½åæè¿ç§çå¿µ
+That's why even we believe in Entra and Microsoft account.
+
+268
+00:11:44,462 --> 00:11:46,264
+å¯¹ æä»¥æä»¬ææäº Copilot
+right so that's why we have copilot
+
+269
+00:11:46,264 --> 00:11:49,846
+å¦æå° Microsoft 365 Copilot ä¸è¿ä¸¤ç§è´¦æ·æ··æ· çè³
+and microsoft 365 copilot conflating the two even
+
+270
+00:11:49,846 --> 00:11:52,607
+å¨ç¨æ·æ¨¡åä¸ ä¹å¯è½
+in terms of the user model uh is can be
+
+271
+00:11:52,607 --> 00:11:57,951
+é æå°æ å° Edge æµè§å¨åºå®ä¸ºä¸¤ä¸ªéç½®æä»¶ å ä¸ºå®æç¨
+very confusing the reason why i pin uh edge with two profiles is helpful
+
+272
+00:11:57,951 --> 00:11:59,831
+å ä¸ºå¶ä¸­ä¸ä¸ªæç¨çæ¯å¾®è½¯ä¸ªäººè´¦æ·
+because i do it with microsoft account
+
+273
+00:11:59,831 --> 00:12:03,754
+å½æä½ä¸ºä¸ªäººç¨æ·æ¶ï¼
+when i as a as a user as an end as an individual
+
+274
+00:12:03,754 --> 00:12:05,096
+å¦ä¸ä¸ªåç¨ Entra è´¦æ·
+and i do this with entra
+
+275
+00:12:05,096 --> 00:12:06,956
+æ¯å¨å¾®è½¯å·¥ä½æ¶ç¨
+when i'm working at microsoft
+
+276
+00:12:06,956 --> 00:12:10,839
+è¿ç§åºåå¾æç¨
+and it's a helpful demarcation to keep this,
+
+277
+00:12:10,839 --> 00:12:12,479
+è½è®©å¿æºæ¨¡åä¿æç®å
+you know, the metal model simple.
+
+278
+00:12:12,479 --> 00:12:14,880
+å¦å æè§å¾å¦ææææè¿äºé½æ··æ·èµ·æ¥
+Otherwise, I think by conflating it all
+
+279
+00:12:14,880 --> 00:12:17,702
+å°±ä¼åå¾éå¸¸æ··ä¹±
+I think you can really get very tangled.
+
+280
+00:12:17,702 --> 00:12:18,802
+æè§å¾è¿å¾æéç
+I think that makes a lot of sense.
+
+281
+00:12:18,802 --> 00:12:22,063
+é£ææ³é®é®ä½  å³äºä½ å¯¹æªæ¥çè®¾æ³
+So I want to ask you maybe a question about your vision.
+
+282
+00:12:22,063 --> 00:12:24,865
+æºè½ææ¬ä¼¼ä¹æ­£ä¸é
+So the cost of intelligence does seem to be dropping
+
+283
+00:12:24,865 --> 00:12:27,046
+è¿é ææè¶è¿äºé¶
+rapidly, hopefully approaching zero.
+
+284
+00:12:27,046 --> 00:12:29,746
+æè§å¾æªæ¥ä¼æ¯ä¸ä¸ªéå¸¸è¿·äººçä¸ç
+I think it's going to be such a fascinating world in the future.
+
+285
+00:12:29,746 --> 00:12:31,107
+ä½ è§å¾å¢ï¼
+What do you think
+
+286
+00:12:31,107 --> 00:12:32,947
+ä½ è§å¾ä¼æ¶ç°åºåªäºåºç¨åºæ¯ï¼
+what use cases do you think are going to open up?
+
+287
+00:12:32,947 --> 00:12:34,849
+ä½ ææå¾ä»ä¹ï¼
+What are you most excited about
+
+288
+00:12:34,849 --> 00:12:36,940
+å½æºè½ææ¬ä¸éæ¶ï¼
+when the cost of intelligence drops?
+
+289
+00:12:36,940 --> 00:12:38,320
+è¶è¿äºé¶
+approach is zero
+
+290
+00:12:38,320 --> 00:12:38,519
+å¯
+yeah
+
+291
+00:12:38,519 --> 00:12:40,701
+ææææ¯ å¯¹ææ¥è¯´ è¯´å°åº å¯¹åï¼
+i mean to me ultimately right
+
+292
+00:12:40,701 --> 00:12:43,581
+æ¾ç¼ä¸ç
+when i look out there in the world
+
+293
+00:12:43,581 --> 00:12:46,782
+æä»¬æ¯å¦éè¦è®©æç§ä¸è¥¿æ´åè£ï¼
+uh do we need more abundance of something
+
+294
+00:12:46,782 --> 00:12:50,842
+ä¾å¦ç§æåæºè½ å®ä»¬è½
+like technology like uh intelligence that can then
+
+295
+00:12:50,842 --> 00:12:54,283
+æç»æ¨å¨çäº§ååç»æµå¢é¿
+ultimately drive productivity and economic growth
+
+296
+00:12:54,283 --> 00:12:57,625
+æ²¡é æçäºç ä½ ç
+absolutely right i look around and say man you know,
+
+297
+00:12:57,625 --> 00:13:01,729
+ç¼ä¸ æ è®ºæ¯ä¸ºäºæå¶éèè¿æ¯ä¿è¿ç»æµå¢é¿
+right now to tame either inflation or improve economic growth
+
+298
+00:13:01,729 --> 00:13:02,970
+æä»¬é½éè¦ä¸äºå¸®å©
+we need some help.
+
+299
+00:13:02,970 --> 00:13:05,493
+æä»¥è¯´ ç°å¨æ­£æ¯æ¶å
+Like, so this is, you know, high time.
+
+300
+00:13:05,493 --> 00:13:07,053
+é£ä¹å¦æä½ æ¿è¿ä»¶äºæ¥è¯´
+So if you sort of take that thing
+
+301
+00:13:07,053 --> 00:13:10,037
+åæ¿æä»¬å¨å¼åèå¤§ä¼ä¸åäº«è¿çä¾å­æ¥è¯´
+and take sort of the example we even shared in our developer conference
+
+302
+00:13:10,037 --> 00:13:12,219
+æ¯å¦ç¦å»å­¦é¢è½åå°ä»ä¹ï¼
+as to what Stanford Medicine was able to do
+
+303
+00:13:12,219 --> 00:13:14,399
+å¨å¤çäºå³éå¤§çäºæä¸
+for something real high stakes, right?
+
+304
+00:13:14,399 --> 00:13:19,028
+æ¯å¦å¨è¿ç¤å¤å­¦ç§ä¼è¯åççæ¤çæ¹é¢
+Like, you know, tumor board meetings and oncology and cancer care.
+
+305
+00:13:19,028 --> 00:13:21,229
+ä»ä»¬å°ææè¿äºææ¯
+They were able to take all this technology
+
+306
+00:13:21,229 --> 00:13:23,528
+å¹¶åå®å ä»¥åºç¨
+and apply it in a real way
+
+307
+00:13:23,528 --> 00:13:29,431
+éè¿ Foundry å¹³å°ä¸çå¤æºè½ä½æ¡æ¶ åè°
+where it was a multi-agent framework they used in Foundry to orchestrate
+
+308
+00:13:29,431 --> 00:13:33,491
+ççãä¸´åºè¯éªãPubMed æ°æ®
+pathology, clinical trials, PubMed data,
+
+309
+00:13:33,491 --> 00:13:35,972
+æç»è®©è¿ç¤å¤å­¦ç§ä¼è¯å¼å¾æ´å¥½
+ultimately to have a better tumor board meeting
+
+310
+00:13:35,972 --> 00:13:37,212
+åå°è¿äºæ°æ®
+and then have the data
+
+311
+00:13:37,212 --> 00:13:41,073
+åä»ä¸­å¾åºçä¿¡æ¯ å¯¼å¥å° PowerPointãæå­¦è¯¾ç¨ä¸­
+and the information from that go into PowerPoint, into a teaching class
+
+312
+00:13:41,073 --> 00:13:44,072
+æ Teams ä¸­ ä»¥ä¾¿å¢éåä½
+or into teams for people to collaborate.
+
+313
+00:13:44,072 --> 00:13:46,234
+å¨æçæ¥ è¿æ­£æ¯
+That is, to me
+
+314
+00:13:46,234 --> 00:13:47,195
+æªæ¥å¿é¡»å®ç°çæ¹å
+what needs to happen.
+
+315
+00:13:47,195 --> 00:13:49,635
+å»çä¿å¥å æå½ GDP ç 20% æ¥è¿
+Healthcare is 20% of our GDP, close to
+
+316
+00:13:49,635 --> 00:13:53,697
+æ­¤æµç¨ä¸­çå¤§éå¼é
+a lot of the expenses in this workflow.
+
+317
+00:13:53,697 --> 00:13:58,660
+é£ä¹å¦ææ¯å®¶å»çæºæé½è½å¼å§æ¹åæ£èæ¤ç
+And so if every provider out there can start improving their patient care
+
+318
+00:13:58,660 --> 00:14:02,442
+åæ²»çææ å¹¶å©ç¨ AI éä½ææ¬
+and outcomes and reducing costs using AI
+
+319
+00:14:02,442 --> 00:14:05,504
+è¿å°å¯¹æä»¬çç¤¾ä¼äº§çæ·±è¿å½±å
+that's going to have a profound impact in our societies.
+
+320
+00:14:05,504 --> 00:14:07,666
+è¿æ­£æ¯æææå¾ç
+And so that's what I'm really looking forward to.
+
+321
+00:14:07,666 --> 00:14:09,287
+æ¯ç æè®¤ä¸ºå»çä¿å¥çåºç¨åºæ¯
+Yeah, I think the health care use cases
+
+322
+00:14:09,287 --> 00:14:12,788
+æå¯¹è¶ä¸ªæ§åå»çä¿å¥æå°éå¸¸å´å¥
+I'm extremely excited about hyper-personalized health care.
+
+323
+00:14:12,788 --> 00:14:16,631
+æå·²ç»ç¨ ChatGPT Copilot æ¥åç­é®é¢
+I already used ChatGPT Copilot to answer questions
+
+324
+00:14:16,631 --> 00:14:18,972
+å³äºæä¸ªäººå¥åº·
+about my own personal health.
+
+325
+00:14:18,972 --> 00:14:20,153
+è¿éå¸¸éå¸¸ä»¤äººå´å¥
+It is very, very exciting.
+
+326
+00:14:20,153 --> 00:14:22,796
+è¿æ ä¸äºç ç©¶
+And also, some of the research
+
+327
+00:14:22,796 --> 00:14:27,198
+æ¯ä½ å±ç¤ºç æ¯å¦æµ¸æ²¡å¼å·å´ å¯¹å§ï¼
+that you showed off, the immersion cooling, right?
+
+328
+00:14:27,198 --> 00:14:29,260
+è¿é½ææ°åç°
+That was discovered.
+
+329
+00:14:29,260 --> 00:14:30,341
+ææç§å­¦
+Material science.
+
+330
+00:14:30,341 --> 00:14:32,624
+è¿éé¢å­¦é®å¯å¤§äº
+There's just so much there.
+
+331
+00:14:32,624 --> 00:14:36,868
+æå¬è¯´ä¸äºå¹´è½»äºº
+So anecdotally, I've heard from some of the younger generation
+
+332
+00:14:36,868 --> 00:14:40,129
+è¦ä¹å®å¨ä¸ç¨ AI
+that they're either avoiding AI altogether
+
+333
+00:14:40,129 --> 00:14:41,991
+è¦ä¹åªæ¯è½»åº¦ä½¿ç¨
+or maybe just using it lightly
+
+334
+00:14:41,991 --> 00:14:45,375
+å·ä½æ¥è¯´ ä»ä»¬è®¤ä¸º AI è½è
+and specifically because the energy usage they're thinking
+
+335
+00:14:45,375 --> 00:14:50,078
+å°ä¸¥éå½±åå°ç
+is going to pretty significantly negatively affect our planet
+
+336
+00:14:50,078 --> 00:14:51,811
+é£ä¹ä½ ä»¬
+and So how do you
+
+337
+00:14:51,811 --> 00:14:53,373
+å¾®è½¯å¯¹æ­¤æä¹çï¼
+how does Microsoft think about that?
+
+338
+00:14:53,373 --> 00:14:56,115
+ä½ ä»¬ä¼å¦ä½è®©ä»ä»¬å®å¿ï¼
+What words of confidence would you give to them?
+
+339
+00:14:56,115 --> 00:14:57,716
+å¯ é¦å
+Yeah, first of all
+
+340
+00:14:57,716 --> 00:14:59,717
+å¹´è½»ä¸ä»£
+the fact that the younger generation
+
+341
+00:14:59,717 --> 00:15:03,562
+å¦ç½è¯´ å¦æ­¤å³æ³¨è¿ä»¶äº å®å¨ä»¤äººæ¯å¥
+cares about this deeply is so inspiring, quite frankly
+
+342
+00:15:03,562 --> 00:15:07,684
+å ä¸ºä»æç§æä¹ä¸è¯´ è¿æ­£æ¯æä»¬éè¦çæ¨å¨
+because at some level it is sort of the right push
+
+343
+00:15:07,684 --> 00:15:09,606
+å¥½è®©æä»¬é½è½ç¡®ä¿¡
+for all of us to be able to say, okay
+
+344
+00:15:09,606 --> 00:15:13,865
+æä»¬æåé çä¸å é½è½ä»æ ¹æ¬ä¸å¸®å©
+whatever we are creating is is fundamentally helping
+
+345
+00:15:13,865 --> 00:15:16,707
+å®ç°ç¤¾ä¼æçéçææ
+with these outcomes that matter to us in society
+
+346
+00:15:16,707 --> 00:15:17,708
+æ è®ºæ¯å»çä¿å¥
+whether it's in healthcare
+
+347
+00:15:17,708 --> 00:15:18,869
+è¿æ¯æè²
+whether it's in education
+
+348
+00:15:18,869 --> 00:15:20,750
+è¿æ¯éèæå¡çæ®å
+whether it's access to financial services
+
+349
+00:15:20,750 --> 00:15:21,770
+æ è®ºåªä¸ªé¢å
+whatever the domain is.
+
+350
+00:15:21,770 --> 00:15:23,452
+å½æ ¹ç»åº é½æ¯ç»æµå¢é¿
+Ultimately, it's economic growth
+
+351
+00:15:23,452 --> 00:15:25,673
+è¿æ¯ç»æµç¹è£ä¸å¯è¶³
+it's economic prosperity and abundance.
+
+352
+00:15:25,673 --> 00:15:27,134
+é£ä¹ æä»¬åè¯´ç¬¬ä¸ç¹
+So let's take that as the first thing
+
+353
+00:15:27,134 --> 00:15:30,576
+ä¹å°±æ¯è¯´ æä»¬ä¸åªæ¯ä¸ºäºææ¯æå°±
+which is we're not doing this just for some tech accomplishment
+
+354
+00:15:30,576 --> 00:15:35,254
+æ´æ¯ä¸ºäºè§£å³äººç±»åå°çé¢ä¸´çææ
+but we're doing it to solve the challenges of people and planet.
+
+355
+00:15:35,254 --> 00:15:37,056
+å¶æ¬¡ ç¬¬äºç¹ä¹åæ ·éè¦
+Then the second part is also important
+
+356
+00:15:37,056 --> 00:15:40,078
+ä¹å°±æ¯æä»¬å¿é¡»ä»¥å¯æç»­çæ¹å¼å»å å¯¹åï¼
+which is we've got to do it in a sustainable way, right?
+
+357
+00:15:40,078 --> 00:15:41,581
+è¿å°±æ¯å¯æç»­çå¯è¶³
+It's sustainable abundance.
+
+358
+00:15:43,042 --> 00:15:44,202
+é£ä¹ å¦æçæ¯è¿æ ·
+And then if that is the case
+
+359
+00:15:45,264 --> 00:15:49,769
+æå¸¸è¯´çä¸ä¸ªå¬å¼å°±æ¯ï¼æ¯ç¾åæ¯ç¦ç¹çä»£å¸æ°
+then one of the equations I go back to is it's tokens per dollar per watt.
+
+360
+00:15:51,443 --> 00:15:59,193
+æä»¬è½å°è½¯ä»¶ä½ä¸ºæå·å¯å¡æ§çèµæº
+The fact that we are able to use software as the most malleable resource
+
+361
+00:15:59,193 --> 00:16:02,197
+é«æå©ç¨è½æº
+to use energy in the most efficient way
+
+362
+00:16:02,197 --> 00:16:04,721
+åé æå¤§ç¨åº¦çå¯è¶³
+to generate the most amount of abundance
+
+363
+00:16:04,721 --> 00:16:07,283
+è¿èæ¹åå¥åº·ãæè²
+which in turn then improves health and education
+
+364
+00:16:07,283 --> 00:16:10,515
+ç­åé¡¹ææ è¿é½æ¯å¥½äº
+and other outcomes, is a good thing.
+
+365
+00:16:10,515 --> 00:16:11,196
+æä»¬å¿é¡»
+And we just have to
+
+366
+00:16:11,196 --> 00:16:12,697
+åæä¸å» å¯¹å§ï¼
+stay on it, right?
+
+367
+00:16:12,697 --> 00:16:14,437
+ç°å®æ¯ æ´ä¸ªç§æè¡ä¸æå ä»½é¢
+The reality is all of tech
+
+368
+00:16:14,437 --> 00:16:14,837
+ä¹å°± 2%ã3%
+is what, 2%, 3%
+
+369
+00:16:14,837 --> 00:16:17,619
+å¤§æ¦æ¯å½ä»çµç½ç¨çµ
+of sort of the grid power today
+
+370
+00:16:17,619 --> 00:16:19,000
+ææ»è½èç
+or total power consumption.
+
+371
+00:16:19,000 --> 00:16:19,799
+æä»¥è¿å¾®ä¸è¶³é
+So it's minor,
+
+372
+00:16:19,799 --> 00:16:20,919
+ä½å®ç¡®å®ä¼ç¿»å
+but yes, it'll double.
+
+373
+00:16:22,301 --> 00:16:22,721
+é£ä¹ å¦æ
+And so if
+
+374
+00:16:22,721 --> 00:16:24,221
+å®éè¦ç¿»å
+it needs to double
+
+375
+00:16:24,221 --> 00:16:25,101
+å®å°±éè¦è·å¾
+it needs to have
+
+376
+00:16:25,101 --> 00:16:27,082
+ç¤¾ä¼çè®¤å¯æè½ç¿»å
+the social permission to double.
+
+377
+00:16:28,202 --> 00:16:30,443
+å®éè¦åé æ´å¤
+It needs to create a lot more
+
+378
+00:16:30,443 --> 00:16:31,664
+å¨ç°å®ä¸çä¸­çä»·å¼
+value in the real world.
+
+379
+00:16:31,664 --> 00:16:33,105
+äºå®ä¸ è¿ä¹æ¯
+In fact, that's one of the reasons why
+
+380
+00:16:33,105 --> 00:16:34,865
+æè§å¾æä»¬ç§æè¡ä¸
+I feel like we as a tech industry
+
+381
+00:16:34,865 --> 00:16:39,187
+ä¸è½åªå±éäºå¤§å®¶é½å¨ç¨çææ¬¾äº§å
+need to be anchored on not just one product of ours that everybody's using
+
+382
+00:16:40,208 --> 00:16:41,629
+åªä¸ºå¨±ä¹æ¶é£ï¼
+for doing fun things
+
+383
+00:16:41,629 --> 00:16:45,732
+è¦ç¨å¨å»çä¿å¥ãææç§å­¦
+it has to be in healthcare, in material science,
+
+384
+00:16:45,732 --> 00:16:50,176
+æ¶µçå¹¿æ³çç¥è¯åå·¥ä½ æåå°ä¼ä¸ççäº§å
+in broad knowledge work in a small business getting productivity.
+
+385
+00:16:50,176 --> 00:16:53,238
+å ä¸ºè¿æ ·æä»¬æè½è·å¾ç¤¾ä¼è®¤å¯
+Because that's what will give us the social permission
+
+386
+00:16:53,238 --> 00:16:56,520
+ç»§ç»­ä½¿ç¨è½æºè¿ç§ç¨ç¼ºèµæº
+to continue to use the scarce resource called energy
+
+387
+00:16:56,520 --> 00:16:58,642
+å¹¶ä»¥å¯æç»­çæ¹å¼å©ç¨
+do that in a sustainable way.
+
+388
+00:16:58,642 --> 00:17:01,663
+æä»¬æ¯æ¿ä»£è½æºæå¤§çéè´­åä¹ä¸
+We are some of the biggest buyers of alternative energy.
+
+389
+00:17:01,663 --> 00:17:06,008
+äºå®ä¸ å¯ä»¥è¯´å¸åºä¸æ°é¡¹ç®æå¤§çè¡¥è´´
+In fact, you could say the greatest subsidy out there for new projects
+
+390
+00:17:06,008 --> 00:17:07,729
+å°±æ¥èªäºæä»¬è¿æ ·çäºº
+is from people like us.
+
+391
+00:17:08,789 --> 00:17:11,510
+æä»¬ç¡®å®æ³ç¡®ä¿è½ç»§ç»­å¨è¿æ¹é¢åªå
+We really want to make sure we continue to push on it,
+
+392
+00:17:11,510 --> 00:17:15,334
+ä½æç»è½æåæ¯ç¾åæ¯ç¦ç token äº§åº
+but ultimately deliver tokens per dollar per watt
+
+393
+00:17:15,334 --> 00:17:17,395
+ä»èä¿è¿ç»æµç¹è£
+such that it creates economic prosperity.
+
+394
+00:17:17,395 --> 00:17:18,175
+å¾é«å´ä½ è¿ä¹è¯´
+I'm glad you said that.
+
+395
+00:17:18,175 --> 00:17:20,178
+æä¼è½¬åç»é£äºéå¸¸æå¿§çäºº
+I'm going to tell the folks who are very nervous
+
+396
+00:17:20,178 --> 00:17:22,278
+ä½ å³äºç¯å¢å½±åæè¯´çè¯
+about the environmental impact what you said
+
+397
+00:17:22,278 --> 00:17:24,181
+æä¹ä¼ç»ä»ä»¬çè¿ä¸ªè§é¢ æä»¥è°¢è°¢ä½ 
+and I'll show them this video, so thank you.
+
+398
+00:17:25,446 --> 00:17:28,008
+æ­£åççéå¤§è½¬å
+There's definitely a major shift
+
+399
+00:17:28,008 --> 00:17:30,209
+å½åå¨è®¡ç®æ¶æé¢å
+in computing architecture happening right now.
+
+400
+00:17:30,209 --> 00:17:33,529
+ç¡®å®æ§ä¸éç¡®å®æ§é¨åä¹é´ççé
+The line between deterministic and non-deterministic parts
+
+401
+00:17:33,529 --> 00:17:36,050
+æ¶æä¸­æ­£å¨æ¨¡ç³
+of the architecture are kind of getting blurred.
+
+402
+00:17:37,131 --> 00:17:39,231
+æå ä¸ªæåçå°äºä¸ä¸ªéå¸¸é·çæ¼ç¤º
+I saw this really cool demo a few months ago
+
+403
+00:17:39,231 --> 00:17:42,073
+ä»ä»¬ç¨æ©æ£æ¨¡åéç°äºãæ¯ç­æå£«ãè¿æ¬¾æ¸¸æ
+where they recreated the game Doom using a diffusion model.
+
+404
+00:17:42,073 --> 00:17:44,212
+æ¯ä¸å¸§é½æ¯è¢«é¢æµåºæ¥ç
+Every single frame was predicted.
+
+405
+00:17:44,212 --> 00:17:46,013
+ä½ æ¯å¦é¢è§æªæ¥
+Do you ever see a future in
+
+406
+00:17:46,013 --> 00:17:48,875
+æä½ç³»ç»ä¹ä¼æ¯è¿æ ·åï¼
+which the operating system is similar?
+
+407
+00:17:48,875 --> 00:17:53,436
+åºå±å¯è½å ä¹æ²¡æä¼ ç»ä»£ç 
+There's maybe no or very little underlying traditional code.
+
+408
+00:17:54,717 --> 00:17:55,617
+æä»¬ä¹æä¸ä¸ªç±»ä¼¼ç
+We had a similar one
+
+409
+00:17:55,617 --> 00:17:58,719
+æ¯å¦æä»¬æ¾æå»ºç Muse æ¨¡å
+like this Muse model that we built
+
+410
+00:17:58,719 --> 00:18:00,559
+å®å°±æ¯ä¸ä¸ªä¸çå¨ä½æ¨¡å
+was a world action model that we had built
+
+411
+00:18:00,559 --> 00:18:02,840
+ä½æä»¬ç¨æ¸¸ææ°æ®è®­ç»äºå®
+but we trained it on gaming data.
+
+412
+00:18:02,840 --> 00:18:04,560
+å®è½å®ç°çåè½ æ¬è´¨ä¸æ¯
+And it starts to do, essentially
+
+413
+00:18:04,560 --> 00:18:06,942
+ä½ ç¨ Xbox ææè¾å¥å¨ä½
+you can have an Xbox controller as actions
+
+414
+00:18:06,942 --> 00:18:09,442
+ç¶åçæä¸ä¸ä¸ªåºæ¯
+that are then used to generate the next scene
+
+415
+00:18:09,442 --> 00:18:12,443
+è¿æç¹åâ¦â¦ä½ å¯ä»¥æå®æ³è±¡ææºå¨äººææ¯
+which is sort of pretty... It's kind of like robotics
+
+416
+00:18:12,443 --> 00:18:13,744
+åçå°±æ¯å¦æ­¤
+you can think of is like that
+
+417
+00:18:13,744 --> 00:18:15,305
+æ¸¸æä¹æ¯è¿æ ·
+and gaming is like that.
+
+418
+00:18:15,305 --> 00:18:18,693
+æä»¥ å¯ä»¥è¯´ä¸åé½æ¯â¦â¦çæç
+And so, yes, everything is... generated, so to speak.
+
+419
+00:18:19,694 --> 00:18:27,159
+è¯´å°æä½ç³»ç» å¯¹ææ¥è¯´ æçæ³æ³æ¯
+The operating system, you know, to me, this idea that, you know
+
+420
+00:18:27,159 --> 00:18:30,901
+ææ¶æè§å¾æä»¬çè³è¿åå¼ºè°äºç¡®å®æ§
+sometimes I think we even overstate the determinism
+
+421
+00:18:30,901 --> 00:18:33,082
+ä¹å°±æ¯æä»¬æè°çâç¡®å®æ§ç³»ç»âæå·å¤ç å¯¹å§ï¼
+of what we call deterministic systems, right?
+
+422
+00:18:33,082 --> 00:18:36,523
+æ¯ç« å°±ä¸ä¸ªè½¯ä»¶ç¨åºèè¨
+Because after all, if you take a software program
+
+423
+00:18:36,523 --> 00:18:38,065
+ä½ æ æ³è¯æå® æ¯å§ï¼
+you can't prove it, right?
+
+424
+00:18:38,065 --> 00:18:39,385
+è¿å¯ä»¥è¯´æ¯ä¸å¤§
+I mean, that's sort of one of the
+
+425
+00:18:39,385 --> 00:18:43,587
+è®¡ç®æºç§å­¦é¢ä¸´çåºæ¬ææ
+fundamental challenges of computer science.
+
+426
+00:18:43,587 --> 00:18:46,113
+æä»¥ æè®¤ä¸ºæ¯ç
+And so therefore, I think Yes
+
+427
+00:18:46,113 --> 00:18:47,614
+å®æ¯ä¸ä¸ªéæºç³»ç»
+it's a stochastic system
+
+428
+00:18:47,614 --> 00:18:50,614
+ä½è¿ä¸ªéæºç³»ç»ç¡®å®éè¦è¿è¡
+but this stochastic system does need to work
+
+429
+00:18:50,614 --> 00:18:55,675
+ä»¥æç§ç¡®å®æ§æ¹å¼ è³å°è½è®©æä»¬è¿è¡æ£æ¥
+in deterministic ways that we can at least inspect.
+
+430
+00:18:55,675 --> 00:18:57,536
+å¦çå°è¯´ é©¬æ¯åå¨ä¸»é¢æ¼è®²ä¸­æå°
+Quite frankly, what Elon said in the keynote
+
+431
+00:18:57,536 --> 00:18:58,817
+å¨æéè®¿ä»æ¶ ä»è¯´ å¿
+when I interviewed him, he said, hey
+
+432
+00:18:58,817 --> 00:19:01,717
+æä»¬å¿é¡»çè§£æºè½çç©çå­¦
+we've got to understand the physics of intelligence.
+
+433
+00:19:01,717 --> 00:19:03,498
+è¿å¶å®æ¯ä¸ªå¾å¥½çæèæ¹å¼
+He's actually a good way to think about it
+
+434
+00:19:03,498 --> 00:19:05,998
+ä¹å°±æ¯è¯´ æä»¬å¿é¡»æ³åæ³åå°ä¸ç§ç¶æ
+which is we have to somehow get back to a place
+
+435
+00:19:05,998 --> 00:19:08,924
+å¨è¿ç§ç¶æä¸ å½æä»¬æè¿äºå¤æç³»ç»æ´åèµ·æ¥æ¶
+where when we stitch these complex systems together
+
+436
+00:19:08,924 --> 00:19:12,185
+æä»¬è½ææç§æ¹æ³çè§£
+There is some way for us to understand the physics
+
+437
+00:19:12,185 --> 00:19:17,387
+è¿äºå¤æç³»ç»çç©çåç å¹¶å¯¹å¶è¿è¡éå¶ãæ²çå
+of these complex systems and then bound them, sandbox them
+
+438
+00:19:17,387 --> 00:19:18,228
+è¯¸å¦æ­¤ç±»
+and what have you.
+
+439
+00:19:18,228 --> 00:19:20,808
+æè®¤ä¸ºå³ä½¿å¨æä½ç³»ç»ä¸­ æä»¬ä¹å¿é¡»è¿æ ·å
+I think that that's what we will have to do even in an operating system.
+
+440
+00:19:20,808 --> 00:19:23,109
+ä½å½æåé¡¾è¿ä¸åæ¶
+But when I look back at it
+
+441
+00:19:23,109 --> 00:19:25,509
+ä»¥æä»¬ååå¸çç¼ç ä»£çä¸ºä¾
+you take the coding agent that we just launched.
+
+442
+00:19:25,509 --> 00:19:28,291
+æææçæ¯ è¯¥ç¼ç ä»£çæ¥æä¸ä¸ªç¯å¢
+Interestingly enough, the coding agent has an environment.
+
+443
+00:19:28,291 --> 00:19:31,596
+å¨ GitHub Actions åºå± å¶å®é¨ç½²äºä¸ä¸ªèææº
+Underneath GitHub Actions, you're really putting a virtual machine
+
+444
+00:19:31,596 --> 00:19:33,396
+ç¶åä½ å¶å®å¨è®¾ç½®è¾¹ç
+and then you're really setting the boundaries
+
+445
+00:19:33,396 --> 00:19:35,199
+ä¹å°±æ¯é£ä¸ªèææºç ä¾å¦ï¼
+of that virtual machine, which is, hey
+
+446
+00:19:35,199 --> 00:19:36,660
+å®è½å¦è®¿é®äºèç½ï¼
+does it have internet access or not?
+
+447
+00:19:36,660 --> 00:19:38,041
+ä½ å¿é¡»æ§å¶å®
+You have to control it.
+
+448
+00:19:38,041 --> 00:19:41,565
+å¦æå®è¦è®¿é®ä¸ MCP æå¡å¨ç¸å³çå·¥å·
+If it's going to have access to tools with MCP servers
+
+449
+00:19:41,565 --> 00:19:43,446
+ä½ å¿é¡»æ§å¶å®
+you have to control it.
+
+450
+00:19:43,446 --> 00:19:46,410
+æææä½é½æå®æ´çå®¡è®¡æ¥å¿
+And then there's a full audit log of all of that.
+
+451
+00:19:46,410 --> 00:19:49,287
+æä»¥æè®¤ä¸ºè¿å°±æ¯æä»¬å­¦ä¹ çæ¹å¼
+And so I think that that's how we will learn.
+
+452
+00:19:49,287 --> 00:19:53,429
+å¦ä½å°ä¸ä¸ªå§ä¸ç§°ä¸ºç¡®å®æ§ç³»ç»
+how to essentially mix a deterministic system, so to speak
+
+453
+00:19:53,429 --> 00:19:55,029
+ä¹å°±æ¯æä»¬æå»ºçè½¯ä»¶ç³»ç»
+which is a software system that we built
+
+454
+00:19:55,029 --> 00:19:59,651
+ç¨å¤§éå½ä»¤å¼ä»£ç  å¹¶ä¸è¿ä¸ªä»£ç
+with a lot of imperative code and this agent
+
+455
+00:19:59,651 --> 00:20:03,373
+è¦åèµ·æ¥ å¹¶è®©äº¤äºè¿ç¨
+to couple together and then have the interaction itself
+
+456
+00:20:03,373 --> 00:20:04,772
+å¯è¢«çæ§
+be something that we can monitor.
+
+457
+00:20:07,000 --> 00:20:08,642
+æä»¥è¿ççå¾é·
+So it's really cool
+
+458
+00:20:08,642 --> 00:20:10,262
+ä½ å¨ä¸»é¢æ¼è®²ä¸­è¯´è¿
+because you said in the keynote we're
+
+459
+00:20:10,262 --> 00:20:13,726
+è¿åºè½¬åæåè¿å¥ä¸­å±
+kind of beginning the middle innings of this transition.
+
+460
+00:20:13,726 --> 00:20:16,989
+æä»¥ææè§å¾ç°å¨æ¯è§å¯çå¥½æ¶æº
+So I really think it's a really interesting time to see
+
+461
+00:20:16,989 --> 00:20:19,510
+çä¸åç±»åçè½¯ä»¶èåä¼èµ°åä½æ¹
+where that blend of different types of software go.
+
+462
+00:20:19,510 --> 00:20:20,892
+éå¸¸æè°¢æ¨ä¸æè§é¢
+Thank you so much for meeting with me.
+
+463
+00:20:20,892 --> 00:20:21,512
+æå¾ææ¿
+I appreciate it.
+
+464
+00:20:21,512 --> 00:20:22,093
+éå¸¸æè°¢
+Thank you so much.
+
+465
+00:20:22,093 --> 00:20:22,614
+å¾é«å´
+It's been a pleasure.
+
+466
+00:20:22,614 --> 00:20:24,234
+æè°¢æ¨æ½åºæ¶é´åæ¥
+Thanks for coming and spending the time.
+
+467
+00:20:24,234 --> 00:20:26,257
+æå¾ä¿æèç³»
+And I look forward to being in touch.

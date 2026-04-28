@@ -1,0 +1,272 @@
+# * Settings marked with * are advanced settings that won't appear in the Streamlit page and can only be modified manually in config.py
+# recommend to set in streamlit page
+# -------------------
+# version: "3.0.0"
+# author: "Huanshere"
+# -------------------
+
+## ======================== Basic Settings ======================== ##
+
+display_language: "zh-CN"
+
+# API settings
+api:
+  base_url: 'https://www.amutes.com'            # 标题翻译专用API地址
+  key: 'sk-JVQnFOEZdxhzShgzKenZ3PcBSPJSbqQxmWXzcTN5eUtba3ER'
+  model: 'gemini-3.1-flash-lite-preview'
+  llm_support_json: false
+  # API格式选择 [openai, gemini, anthropic] openai为OpenAI兼容格式，gemini为Gemini原生格式，anthropic为Anthropic原生格式(/v1/messages)
+  api_format: 'gemini'
+
+# 广告移除设置（利用大模型识别字幕中的广告/营销内容并自动移除）
+ad_remove:
+  enabled: true                           # 是否启用广告移除功能
+  min_duration: 8                        # 最小广告片段时长（秒），短于此时长的片段将被忽略
+  prompt: |
+    你是一个专业的视频内容分析助手。请分析以下双语字幕文件内容，识别其中包含**广告、营销推广、赞助商内容、自我宣传**的片段。
+
+    广告/营销内容的特征包括但不限于：
+    1. 产品推广和促销（如优惠码、折扣、链接）
+    2. 赞助商声明（如 "This video is sponsored by..."）
+    3. 频道订阅提醒（如 "Subscribe to my channel", "点击订阅"）
+    4. 社交媒体宣传（如 "Follow me on Twitter/Instagram"）
+    5. 商品/服务推销（如 VPN、课程、软件等）
+    6. 会员/Patreon 宣传
+    7. 其他与主要视频内容无关的营销信息
+
+    **重要规则：**
+    - 只标记明确的广告/营销内容，不要标记正常的视频内容
+    - 如果整个视频都是产品评测或教程，那不算广告，除非有明确的推广语句
+    - 提供精确的时间范围（开始时间和结束时间）
+    - 时间格式必须是 "HH:MM:SS,mmm"（小时:分钟:秒,毫秒）
+
+    字幕内容如下：
+    ```
+    {subtitle_content}
+    ```
+
+    请以 JSON 格式返回分析结果：
+    {
+        "has_ads": true/false,
+        "ad_segments": [
+            {
+                "start_time": "00:00:00,000",
+                "end_time": "00:00:30,000",
+                "reason": "赞助商广告",
+                "content_preview": "这部分的字幕内容预览..."
+            }
+        ],
+        "analysis_summary": "对广告内容的简要总结，如果没有广告则说明'未检测到广告内容'"
+    }
+
+    如果没有检测到广告内容，返回：
+    {
+        "has_ads": false,
+        "ad_segments": [],
+        "analysis_summary": "未检测到广告内容"
+    }
+
+# 标题翻译设置（将YouTube原始英文标题翻译为适合B站的中文标题）
+title_translate:
+  enabled: true                           # 是否启用标题翻译功能
+  api_format: 'gemini'                 # API格式 [gemini, openai, anthropic]，默认使用anthropic原生格式
+  base_url: 'https://www.amutes.com'            # 标题翻译专用API地址
+  key: 'sk-JVQnFOEZdxhzShgzKenZ3PcBSPJSbqQxmWXzcTN5eUtba3ER'              # 标题翻译专用API密钥
+  model: 'gemini-3.1-flash-lite-preview'                 # 标题翻译专用模型
+  temperature: 0.9                        # 生成温度，较高值产生更有创意的标题
+  versions: 3                             # 生成翻译版本数量
+
+# 封面生成设置（基于原始封面图和翻译后的中文标题，生成B站风格的新封面图片）
+  target_language: 简体中文
+  num_versions: 3
+cover_gen:
+  enabled: true                           # 是否启用封面生成功能
+  api_format: 'openai_image'                    # API格式 [gemini, openai_image]，gemini=Gemini原生格式，openai_image=GPT图片API（/v1/images/edits）
+  base_url: 'https://picture.aifast.site'            # 封面生成专用API地址
+  key: 'sk-tBk2g6IJbW4vC8nX81S59V8V5kmQVu3UQvUdRrZ5vlP9Kmjr'              # 封面生成专用API密钥
+  model: 'gpt-image-2'     # 封面生成专用模型（gemini格式填Gemini图生图模型；openai_image格式填 gpt-image-2 等）
+  title_version: 1                        # 使用第几个翻译版本的标题（1=直接有力型, 2=生动网感型, 3=简洁高能型）
+
+# 水印设置
+watermark:
+  enabled: true                         # 是否启用水印
+  text: '国内外大模型中转站：xiaohumini.site，无需梯子，500+大模型快速调用
+
+    aifast.site多渠道号池，香蕉二pro0.1r一张，gpt-image-2（4分8一张）sora、veo、grok，vidu，可灵等'                                                                  # 默认水印文字
+  position: 'topcenter'                    # 水印位置 [topleft, topright, topcenter, bottomleft, bottomright, center]
+  fontsize: 32                            # 基准字体大小（在1080p下的大小，会根据视频分辨率自动缩放，与字幕保持一致）
+  font_color: 'yellow'                    # 字体颜色（与译文字幕一致）
+  opacity: 1.0                            # 不透明度 (0.1-1.0)
+  duration: 15                            # 显示时长（秒）
+# *Number of LLM multi-threaded accesses, set to 1 if using local LLM
+max_workers: 4
+
+# Language settings, written into the prompt, can be described in natural language
+target_language: 'Chinese'
+
+# Whether to use Demucs for vocal separation before transcription
+demucs: true
+
+whisper:
+  # ["large-v3", "large-v3-turbo"]. Note: for zh model will force to use Belle/large-v3
+  model: 'large-v3'
+  # Whisper specified recognition language ISO 639-1
+  language: 'en'
+  detected_language: 'en'
+  # Whisper running mode ["local", "cloud", "elevenlabs"]. Specifies where to run, cloud uses 302.ai API
+  runtime: 'local'
+  # 302.ai API key
+  whisperX_302_api_key: 'your_302_api_key'
+  # ElevenLabs API key (experimental)
+  elevenlabs_api_key: 'your_elevenlabs_api_key'
+
+# Whether to burn subtitles into the video
+burn_subtitles: true
+
+## ======================== Advanced Settings ======================== ##
+# *🔬 h264_nvenc GPU acceleration for ffmpeg, make sure your GPU supports it
+ffmpeg_gpu: true
+
+# *Youtube settings
+youtube:
+  cookies_path: 'D:/14.Software/3.videolingofile/VideoLingo-CONDA-PICK/cookies/youtube_cookies.txt'
+
+# *Default resolution for downloading YouTube videos [360, 1080, best]
+ytb_resolution: 'best'
+
+subtitle:
+  # *Maximum length of each subtitle line in characters
+  max_length: 75
+  # *Translated subtitles are slightly larger than source subtitles, affecting the reference length for subtitle splitting
+  target_multiplier: 1.2
+
+# *Summary length, set low to 2k if using local LLM
+summary_length: 8000
+
+# *Maximum number of words for the first rough cut, below 18 will cut too finely affecting translation, above 22 is too long and will make subsequent subtitle splitting difficult to align
+max_split_length: 20
+
+# *Whether to reflect the translation result in the original text
+reflect_translate: true
+
+# *Whether to pause after extracting professional terms and before translation, allowing users to manually adjust the terminology table output\log\terminology.json
+pause_before_translate: false
+
+## ======================== Dubbing Settings ======================== ##
+# TTS selection [sf_fish_tts, openai_tts, gpt_sovits, azure_tts, fish_tts, edge_tts, custom_tts]
+tts_method: 'fish_tts'
+
+# Background audio settings
+background_audio:
+  # Whether to mute background audio during dubbing (true = mute, false = keep background audio)
+  mute: true
+
+# SiliconFlow FishTTS
+sf_fish_tts:
+  # SiliconFlow API key
+  api_key: 'YOUR_API_KEY'
+  # only for mode "preset"
+  voice: 'anna'
+  # *only for mode "custom", dont set manually
+  custom_name: ''
+  voice_id: ''
+  # preset, custom, dynamic
+  mode: "preset"
+
+# OpenAI TTS-1 API configuration, 302.ai API only
+openai_tts:
+  api_key: 'YOUR_302_API_KEY'
+  voice: 'alloy'
+
+# Azure configuration, 302.ai API only
+azure_tts:
+  api_key: 'YOUR_302_API_KEY'
+  voice: 'zh-CN-YunfengNeural'
+
+# FishTTS configuration, 302.ai API only
+fish_tts:
+  api_key: '2daf2bd92b2e4e29bc2710b526a9ffd3'
+  character: '蔡徐坤'
+  character_id_dict:
+    'AD学姐': '7f92f8afb8ec43bf81429cc1c9199cb1'
+    '丁真': '54a5170264694bfc8e9ad98df7bd89c3'
+    '赛马娘': '0eb38bc974e1459facca38b359e13511'
+    '蔡徐坤': 'e4642e5edccd4d9ab61a69e82d4f8a14'
+    '雷军': '738d0cc1a3e9430a9de2b544a466a7fc'
+
+# SiliconFlow CosyVoice2 Clone
+sf_cosyvoice2:
+  api_key: 'YOUR_SF_KEY'
+
+# Edge TTS configuration
+edge_tts:
+  voice: 'zh-CN-XiaoxiaoNeural'
+
+# SoVITS configuration
+gpt_sovits:
+  character: 'Huanyuv2'
+  refer_mode: 3
+
+f5tts:
+  302_api: 'YOUR_302_API_KEY'
+
+# *Audio speed range
+speed_factor:
+  min: 1
+  accept: 1.2 # Maximum acceptable speed
+  max: 1.4
+
+# *Merge audio configuration
+min_subtitle_duration: 2.5 # Minimum subtitle duration, will be forcibly extended
+min_trim_duration: 3.5 # Subtitles shorter than this value won't be split
+tolerance: 1.5 # Allowed extension time to the next subtitle
+
+
+
+
+
+## ======================== Additional settings ======================== ##
+
+# Whisper model directory
+model_dir: './_model_cache'
+
+# Supported upload video formats
+allowed_video_formats:
+- 'mp4'
+- 'mov'
+- 'avi'
+- 'mkv'
+- 'flv'
+- 'wmv'
+- 'webm'
+
+allowed_audio_formats:
+- 'wav'
+- 'mp3'
+- 'flac'
+- 'm4a'
+
+# Spacy models
+spacy_model_map:
+  en: 'en_core_web_md'
+  ru: 'ru_core_news_md'
+  fr: 'fr_core_news_md'
+  ja: 'ja_core_news_md'
+  es: 'es_core_news_md'
+  de: 'de_core_news_md'
+  it: 'it_core_news_md'
+  zh: 'zh_core_web_md'
+
+# Languages that use space as separator
+language_split_with_space:
+- 'en'
+- 'es'
+- 'fr'
+- 'de'
+- 'it'
+- 'ru'
+
+# Languages that do not use space as separator
+language_split_without_space:
+- 'zh'
+- 'ja'
